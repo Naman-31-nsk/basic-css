@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lemonade Recipe</title>
+
+    <style>
+       
+        * {
+            font-family: Arial;
+        }
+
+       
+        body {
+            background-color: lightyellow;
+        }
+
+       
+        #title {
+            color: rgb(255, 102, 0);
+        }
+
+        
+        .section {
+            background-color: #ffffff;
+            border: 1px solid black;
+            padding: 10px;
+            margin: 10px;
+        }
+        li {
+            color: #333333;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 id="title">Lemonade Recipe</h1>
+
+    <h2>Ingredients</h2>
+    <ul class="section">
+        <li>2 fresh lemons</li>
+        <li>2 cups cold water</li>
+        <li>2 tablespoons sugar</li>
+        <li>Pinch of salt</li>
+        <li>Ice cubes</li>
+        <li>Mint leaves </li>
+    </ul>
+    <h2>Steps to Prepare</h2>
+    <ol class="section">
+        <li>Cut the lemons and squeeze the juice into a glass</li>
+        <li style="color: blue;">Add sugar and salt to the lemon juice</li> 
+        <li>Pour in cold water and mix well</li>
+        <li>Add ice cubes</li>
+        <li>Garnish with mint leaves</li>
+        <li>Serve chilled</li>
+    </ol>
+
+</body>
+</html>
